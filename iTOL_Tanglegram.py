@@ -373,13 +373,13 @@ def tanglegram(symbiont_meta_data_txt, host_tree_file, color_code_symbiont_txt, 
 
 ########################################################################################################################
 
-metadata_update_date                = '20260423'
+metadata_update_date                = '20260712'
 
 # file in
-meta_data_txt                       = '/Users/songweizhi/Desktop/Sponge_r226/00_metadata/AOA_metadata_%s.txt'           % metadata_update_date
-tree_file                           = '/Users/songweizhi/Desktop/Sponge_r226/07_Sponge_tree/RefSeqs_with_AOA_COI_iden95_g_representatives_JL_wd_WoRMS/Sponge_phylogeny_Maria_topo_genus_level_18S_COI.tree'
-color_code_genome_txt               = '/Users/songweizhi/Desktop/Sponge_r226/00_metadata/color_code_symbiont.txt'
-color_code_sponge_txt               = '/Users/songweizhi/Desktop/Sponge_r226/00_metadata/color_code_sponge.txt'
+meta_data_txt                       = '/Users/songweizhi/Desktop/Sponge_r232/00_metadata/AOA_metadata_%s.txt'           % metadata_update_date
+tree_file                           = '/Users/songweizhi/Desktop/Sponge_r232/07_Sponge_tree/RefSeqs_with_AOA_COI_iden95_g_representatives_JL_wd_WoRMS/Sponge_phylogeny_Maria_topo_genus_level_18S_COI.tree'
+color_code_genome_txt               = '/Users/songweizhi/Desktop/Sponge_r232/00_metadata/color_code_symbiont.txt'
+color_code_sponge_txt               = '/Users/songweizhi/Desktop/Sponge_r232/00_metadata/color_code_sponge.txt'
 leaf_label_rank_str                 = 'c,sc,o,f'        # or None
 color_link_by_host                  = True              # True or False
 color_link_by_host_rank             = 'o'
@@ -396,10 +396,10 @@ connect_sym_info_col                = 'GTDB_Taxon_r232'       # GTDB_Taxon_r232 
 connect_sym_interested_taxon_list   = ['g__Nitrosopumilus']
 
 # plot links by host group
-connection_host_tax_list            = [None, 'c__Hexactinellida', 'o__Dictyoceratida', 'o__Homosclerophorida', 'o__Lyssacinosida', 'o__Tetractinellida', 'o__Verongiida', 'f__Ianthellidae', 'g__Agelas', 'g__Coscinoderma', 'g__Stylissa']
+connection_host_tax_list            = [None, 'c__Hexactinellida', 'o__Dictyoceratida', 'o__Homosclerophorida', 'o__Lyssacinosida', 'o__Tetractinellida', 'o__Verongiida', 'f__Ianthellidae', 'g__Agelas', 'g__Coscinoderma', 'g__Stylissa', 'g__Geodia']
 
 # file out
-op_dir                              = '/Users/songweizhi/Desktop/Sponge_r226/00_metadata/AOA_metadata_%s_iTOL_Tanglegram'     % metadata_update_date
+op_dir                              = '/Users/songweizhi/Desktop/Sponge_r232/00_metadata/AOA_metadata_%s_iTOL_Tanglegram_20261120'     % metadata_update_date
 
 ########################################################################################################################
 
